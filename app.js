@@ -3,8 +3,8 @@
   var RV = window.RV;
   var CFG = window.CONFIG || {};
   var SHEET_URL = (CFG.SHEET_URL || '').trim();
-  var DUR_PADRAO = 1623.8; // 27:03,8 (v3), usado até o vídeo informar a duração
-  var K_ITENS = 'rv-video2-itens-v1', K_NOME = 'rv-nome';
+  var DUR_PADRAO = 1398; // 23:18, usado até o vídeo informar a duração
+  var K_ITENS = 'rv-video4-itens-v1', K_NOME = 'rv-nome';
   var COR_ESTADO = { 'Aberto': 'var(--c-aberto)', 'Em andamento': 'var(--c-andamento)', 'Respondido': 'var(--c-respondido)', 'Feito': 'var(--c-feito)', 'Descartado': 'var(--c-descartado)' };
 
   var state = { items: [], sel: null, filtro: { tipo: '', autor: '', estado: '' }, editId: null, drafts: {}, hash: '' };
@@ -342,7 +342,7 @@
   }
   $('btn-exportar').addEventListener('click', function () {
     var d = new Date(), p = function (n) { return (n < 10 ? '0' : '') + n; };
-    baixar('revisao-video2-' + d.getFullYear() + p(d.getMonth() + 1) + p(d.getDate()) + '-' + p(d.getHours()) + p(d.getMinutes()) + '.json', JSON.stringify(state.items, null, 1));
+    baixar('revisao-video4-' + d.getFullYear() + p(d.getMonth() + 1) + p(d.getDate()) + '-' + p(d.getHours()) + p(d.getMinutes()) + '.json', JSON.stringify(state.items, null, 1));
     toast('JSON exportado.');
   });
   $('btn-importar').addEventListener('click', function () { $('arq-importar').click(); });
