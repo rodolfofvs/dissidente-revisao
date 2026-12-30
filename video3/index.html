@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Revisão · Vídeo 3 · Entreguerras · O Professor Dissidente</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topo">
+  <div class="topo-titulo">
+    <h1>Revisão · Vídeo 3 · Entreguerras · O Professor Dissidente</h1>
+    <p class="sub">Assista, marque o que alterar e responda as dúvidas da Isa.</p>
+  </div>
+  <div class="topo-acoes">
+    <label class="nome-campo">Seu nome
+      <input id="nome" type="text" list="nomes" autocomplete="off" placeholder="Rodolfo ou Rodrigo" maxlength="40">
+      <datalist id="nomes"><option value="Rodolfo"><option value="Rodrigo"></datalist>
+    </label>
+    <span id="status" class="status" role="status" aria-live="polite"><i class="ponto"></i><span id="status-txt">Carregando</span></span>
+  </div>
+</header>
+
+<main class="layout">
+  <section class="coluna-video" aria-label="Player e linha do tempo">
+    <div class="video-caixa">
+      <video id="video" controls preload="metadata" playsinline></video>
+      <p id="video-erro" class="erro" hidden></p>
+    </div>
+    <div class="barra-tempo">
+      <span id="tempo-atual" class="tempo-grande">00:00,0</span>
+      <span class="tempo-sep">/</span>
+      <span id="tempo-total" class="tempo-total">00:00,0</span>
+    </div>
+    <div class="timeline-bloco">
+      <div id="timeline" class="timeline" role="slider" tabindex="0" aria-label="Linha do tempo do vídeo" aria-valuemin="0" aria-valuenow="0">
+        <div id="tl-faixas" class="tl-faixas"></div>
+        <div id="tl-pinos" class="tl-pinos"></div>
+        <div id="tl-cabeca" class="tl-cabeca"></div>
+      </div>
+      <div id="tl-regua" class="tl-regua" aria-hidden="true"></div>
+      <ul class="legenda" aria-label="Legenda dos pinos">
+        <li><i class="pino-leg c-aberto"></i>Aberto</li>
+        <li><i class="pino-leg c-andamento"></i>Em andamento</li>
+        <li><i class="pino-leg c-respondido"></i>Respondido</li>
+        <li><i class="pino-leg c-feito"></i>Feito</li>
+        <li><i class="pino-leg c-descartado"></i>Descartado</li>
+        <li><i class="pino-leg c-isa losango"></i>Dúvida da Isa</li>
+      </ul>
+    </div>
+    <div class="controles">
+      <button type="button" class="btn" data-pula="-10" title="Voltar 10 s (J)">-10 s</button>
+      <button type="button" class="btn" data-pula="-5" title="Voltar 5 s (seta esquerda)">-5 s</button>
+      <button type="button" class="btn" id="btn-play" title="Tocar ou pausar (espaço)">Tocar</button>
+      <button type="button" class="btn" data-pula="5" title="Avançar 5 s (seta direita)">+5 s</button>
+      <button type="button" class="btn" data-pula="10" title="Avançar 10 s (L)">+10 s</button>
+      <button type="button" class="btn btn-principal" id="btn-marcar" title="Marcar o instante atual (M)">Marcar aqui</button>
+    </div>
+    <p class="atalhos">Atalhos: espaço toca/pausa, setas ±5 s, J e L ±10 s, M marca o instante.</p>
+  </section>
+
+  <section class="coluna-lista" aria-label="Marcações e dúvidas">
+    <div class="lista-topo">
+      <h2>Marcações e dúvidas <span id="contagem" class="contagem"></span></h2>
+      <div class="filtros">
+        <label>Tipo <select id="f-tipo"></select></label>
+        <label>Autor <select id="f-autor"></select></label>
+        <label>Estado <select id="f-estado"></select></label>
+      </div>
+      <div class="dados">
+        <button type="button" class="btn btn-peq" id="btn-exportar">Exportar JSON</button>
+        <button type="button" class="btn btn-peq" id="btn-importar">Importar JSON</button>
+        <button type="button" class="btn btn-peq" id="btn-resumo">Copiar resumo</button>
+        <input type="file" id="arq-importar" accept="application/json,.json" hidden>
+      </div>
+    </div>
+    <ol id="lista" class="lista"></ol>
+    <p id="lista-vazia" class="vazio" hidden>Nada por aqui com esses filtros.</p>
+  </section>
+</main>
+
+<dialog id="dlg" aria-labelledby="dlg-titulo">
+  <form id="form" novalidate>
+    <h3 id="dlg-titulo">Nova marcação</h3>
+    <label>Autor
+      <input id="fm-autor" type="text" list="nomes" autocomplete="off" maxlength="40" required>
+    </label>
+    <label>Tipo
+      <select id="fm-tipo"></select>
+    </label>
+    <div class="duas">
+      <label>Início
+        <span class="com-botao"><input id="fm-ini" type="text" inputmode="decimal" placeholder="mm:ss,d" required><button type="button" class="btn btn-peq" id="fm-ini-agora" title="Usar o tempo atual do vídeo">agora</button></span>
+      </label>
+      <label>Fim (opcional)
+        <span class="com-botao"><input id="fm-fim" type="text" inputmode="decimal" placeholder="mm:ss,d"><button type="button" class="btn btn-peq" id="fm-fim-agora" title="Usar o tempo atual do vídeo">agora</button></span>
+      </label>
+    </div>
+    <label>O que alterar
+      <textarea id="fm-texto" rows="4" required placeholder="Descreva a alteração"></textarea>
+    </label>
+    <p id="fm-erro" class="erro" hidden></p>
+    <div class="dlg-acoes">
+      <button type="button" class="btn" id="fm-cancelar">Cancelar</button>
+      <button type="submit" class="btn btn-principal">Salvar</button>
+    </div>
+  </form>
+</dialog>
+
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+<script src="config.js"></script>
+<script src="lib.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
