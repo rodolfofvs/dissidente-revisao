@@ -1,7 +1,7 @@
 [
  {
   "id": "isa-01",
-  "t": 82.5,
+  "t": 152.5,
   "texto": "Abertura: O roteiro fala em '50 anos' do embargo coletivo, mas de 1975 a 2026 são 51. Na tela (cena 17) ficou 'um embargo coletivo que acabou em 1975', sem o número. O embargo dos EUA continua em vigor (a ONU votou pelo fim dele em 28/10/2026), só o coletivo acabou. Está bom assim?",
   "tipo": "Dúvida",
   "autor": "Isa",
@@ -9,11 +9,11 @@
   "thread": [],
   "criadoEm": 0,
   "updatedAt": 0,
-  "tFim": 87.5
+  "tFim": 166.3
  },
  {
   "id": "isa-02",
-  "t": 71,
+  "t": 115.6,
   "texto": "Abertura: '13% dos países do mundo na época' (cena 15): nenhuma das 9 fontes trata disso. Qual é a base (quantos países existiam em 1964)? Entrou na tela porque está no roteiro.",
   "tipo": "Dúvida",
   "autor": "Isa",
@@ -21,11 +21,11 @@
   "thread": [],
   "criadoEm": 0,
   "updatedAt": 0,
-  "tFim": 75
+  "tFim": 121.0
  },
  {
   "id": "isa-03",
-  "t": 75,
+  "t": 121.0,
   "texto": "Abertura: '54% da população mundial' (Bandung): o roteiro escrito diz 54%, mas na gravação o Rodrigo fala 50%. Qual vale? Não há fonte na lista.",
   "tipo": "Dúvida",
   "autor": "Isa",
@@ -33,11 +33,11 @@
   "thread": [],
   "criadoEm": 0,
   "updatedAt": 0,
-  "tFim": 82.5
+  "tFim": 152.5
  },
  {
   "id": "isa-04",
-  "t": 55.5,
+  "t": 85.5,
   "texto": "Abertura: '200 mil toneladas em 2005': o roteiro escrito diz 2005, mas na gravação ele fala 'em 2025'. A fonte do carrossel (EFE) diz safra 2024-2025 abaixo de 150 mil t. Qual ano é o certo?",
   "tipo": "Dúvida",
   "autor": "Isa",
@@ -45,11 +45,11 @@
   "thread": [],
   "criadoEm": 0,
   "updatedAt": 0,
-  "tFim": 61
+  "tFim": 100.8
  },
  {
   "id": "isa-05",
-  "t": 55.5,
+  "t": 85.5,
   "texto": "Abertura: 'Hoje é o 90º' (açúcar): 90º em produção ou em exportação, e em que ano? Na tela ficou só 'HOJE: 90º' logo depois do gráfico de produção.",
   "tipo": "Dúvida",
   "autor": "Isa",
@@ -57,11 +57,11 @@
   "thread": [],
   "criadoEm": 0,
   "updatedAt": 0,
-  "tFim": 61
+  "tFim": 100.8
  },
  {
   "id": "isa-06",
-  "t": 0,
+  "t": 0.0,
   "semTempo": true,
   "texto": "Abertura: Sem fonte achada na pesquisa de 29/12 (estão na tela porque estão no roteiro): 4ª melhor renda per capita (as fontes acadêmicas vão do 2º ao 7º lugar), o dobro da média latino-americana, maior que Espanha e Portugal (a fonte acadêmica compara com Irlanda e Finlândia), estruturas ferroviária e rodoviária, inflação de 0,1% em 1957, 5,9 milhões de toneladas de açúcar por ano e 'nem posição no ranking' de reservas.",
   "tipo": "Dúvida",
@@ -73,7 +73,7 @@
  },
  {
   "id": "isa-07",
-  "t": 30,
+  "t": 43.4,
   "texto": "Abertura: '30 ovos custam mais que o salário mínimo' e 'com 1 salário médio se compram 60 ovos' convivem porque são salários diferentes (mínimo e médio). Os rótulos estão claros na tela, mas quem passar rápido pode achar contradição.",
   "tipo": "Dúvida",
   "autor": "Isa",
@@ -81,11 +81,11 @@
   "thread": [],
   "criadoEm": 0,
   "updatedAt": 0,
-  "tFim": 40
+  "tFim": 53.6
  },
  {
   "id": "isa-08",
-  "t": 40,
+  "t": 53.6,
   "texto": "Abertura: '38% de inflação em 2026': a ONEI dava 38,12% em 12 meses até novembro, e o ano ainda não fechou. Está escrito como no roteiro.",
   "tipo": "Dúvida",
   "autor": "Isa",
@@ -93,11 +93,11 @@
   "thread": [],
   "criadoEm": 0,
   "updatedAt": 0,
-  "tFim": 45
+  "tFim": 65.7
  },
  {
   "id": "isa-09",
-  "t": 40,
+  "t": 53.6,
   "texto": "Abertura: IDH 101º confere com a pesquisa do carrossel, mas não está entre as 9 fontes da lista (seria o PNUD). Acrescentar à lista?",
   "tipo": "Dúvida",
   "autor": "Isa",
@@ -105,11 +105,11 @@
   "thread": [],
   "criadoEm": 0,
   "updatedAt": 0,
-  "tFim": 45
+  "tFim": 65.7
  },
  {
   "id": "isa-10",
-  "t": 87.5,
+  "t": 166.3,
   "texto": "Abertura: Selos de fonte no rodapé: só pus onde o roteiro diz o assunto da fonte (Banco Mundial, Resolução 14/2006 e Exame, Universidade de Columbia, FMI 1960, Reuters). É leitura minha da lista: o Rodrigo confirma? Banco Mundial 1951, ONU 1960 e EFE aparecem só na lista final.",
   "tipo": "Dúvida",
   "autor": "Isa",
@@ -117,11 +117,11 @@
   "thread": [],
   "criadoEm": 0,
   "updatedAt": 0,
-  "tFim": 92.0
+  "tFim": 171.1
  },
  {
   "id": "isa-11",
-  "t": 30,
+  "t": 43.4,
   "texto": "Abertura: 'Exame, salário mínimo atualizado em 29 de dezembro de 2026': a data é de ontem. Confere?",
   "tipo": "Dúvida",
   "autor": "Isa",
@@ -129,11 +129,11 @@
   "thread": [],
   "criadoEm": 0,
   "updatedAt": 0,
-  "tFim": 35.5
+  "tFim": 49.4
  },
  {
   "id": "isa-12",
-  "t": 64.5,
+  "t": 107.6,
   "texto": "Abertura: 'Presidente dos EUA do Partido Democrata John Kennedy' no roteiro: na tela ficou '1962: OS EUA AMPLIAM O EMBARGO', sem partido nem nome, pela regra do canal. Quer o nome do Kennedy de volta (sem o partido)?",
   "tipo": "Dúvida",
   "autor": "Isa",
@@ -141,11 +141,11 @@
   "thread": [],
   "criadoEm": 0,
   "updatedAt": 0,
-  "tFim": 71
+  "tFim": 115.6
  },
  {
   "id": "isa-13",
-  "t": 82.5,
+  "t": 152.5,
   "texto": "Abertura: 'A ditadura cubana culpa 15 países...': mantive a ideia do roteiro, sem o 'ao invés de reconhecer sua incompetência e seu fracasso', para não ficar texto demais. Quer a frase inteira?",
   "tipo": "Dúvida",
   "autor": "Isa",
@@ -153,11 +153,11 @@
   "thread": [],
   "criadoEm": 0,
   "updatedAt": 0,
-  "tFim": 87.5
+  "tFim": 166.3
  },
  {
   "id": "isa-14",
-  "t": 0,
+  "t": 0.0,
   "semTempo": true,
   "texto": "Abertura: A abertura tem 92 s (o alvo era 60 a 90). Se quiser cortar, as candidatas são a cena 15 (13%, 4 s) e a lista de fontes no fim (4,5 s), que pode ir para a descrição do vídeo.",
   "tipo": "Dúvida",
@@ -169,7 +169,7 @@
  },
  {
   "id": "isa-15",
-  "t": 0,
+  "t": 0.0,
   "semTempo": true,
   "texto": "Abertura: Licença a conferir (material do Rodrigo, origem desconhecida): Vedado/FOCSA, Hotel Nacional em cor, rua com letreiros Philco e prédios em ruína 'Cuba hoje'. O Rodrigo sabe de onde vieram? Se não, troco por imagem do Commons antes da versão final.",
   "tipo": "Dúvida",
@@ -181,7 +181,7 @@
  },
  {
   "id": "isa-16",
-  "t": 0,
+  "t": 0.0,
   "semTempo": true,
   "texto": "Abertura: Domínio público conferido (Commons): Ciudad Deportiva, postal do Malecón, postal do Capitólio à noite, postal da usina de açúcar e mapas da CIA. Bandeira, TV, ovos, ouro, saco e gráficos foram desenhados por código.",
   "tipo": "Dúvida",
@@ -193,7 +193,7 @@
  },
  {
   "id": "isa-17",
-  "t": 58,
+  "t": 92.5,
   "texto": "Abertura: Trilha: a mesma son/bolero dos Reels de Cuba, em loop porque tem 58 s e a abertura 92 s. Na emenda (aos 58 s) pode dar para perceber o recomeço. Se incomodar, dá para gerar uma trilha de 90 s (cerca de 160 créditos, só com o ok).",
   "tipo": "Dúvida",
   "autor": "Isa",
@@ -204,7 +204,7 @@
  },
  {
   "id": "isa-18",
-  "t": 0,
+  "t": 0.0,
   "semTempo": true,
   "texto": "Abertura: Locução: não pus. Se preferir, dá para montar a colagem em cima da voz do Rodrigo, com cada número entrando junto com a fala (sem custo, mas a abertura ficaria com cerca de 2:50).",
   "tipo": "Dúvida",
@@ -216,7 +216,7 @@
  },
  {
   "id": "isa-19",
-  "t": 141.91,
+  "t": 221.03,
   "texto": "Vídeo: 'Porque por mal prevalecer, basta que os bons não façam nada': tropeço na frase. Costuma ser atribuída a Edmund Burke, mas a atribuição é duvidosa. Não pus autor na tela.",
   "tipo": "Dúvida",
   "autor": "Isa",
@@ -227,7 +227,7 @@
  },
  {
   "id": "isa-20",
-  "t": 314.91,
+  "t": 394.03,
   "texto": "Vídeo: Números da repressão (3.069 execuções por fuzilamento, Hugh Thomas, 1.273 mortes políticas suspeitas, 1.183 desaparecimentos, 279 mortes em fuga, 192 suicídios, 506 mortes por falta de atendimento médico): não veio card de fonte. Na v1 está 'FALTA O RODRIGO INDICAR'. O Reel 04 usou 3.084 fuzilamentos (Cuba Archive). Qual é a fonte e a data?",
   "tipo": "Dúvida",
   "autor": "Isa",
@@ -235,11 +235,11 @@
   "thread": [],
   "criadoEm": 0,
   "updatedAt": 0,
-  "tFim": 354.91
+  "tFim": 434.03
  },
  {
   "id": "isa-21",
-  "t": 366.91,
+  "t": 446.03,
   "texto": "Vídeo: 'Em discurso, em 1965, Fidel admitiu 20 mil presos políticos': pelo que conheço foi em entrevista ao jornalista Lee Lockwood (1965), não em discurso. Conferir antes de publicar.",
   "tipo": "Dúvida",
   "autor": "Isa",
@@ -250,7 +250,7 @@
  },
  {
   "id": "isa-22",
-  "t": 384.91,
+  "t": 464.03,
   "texto": "Vídeo: 'Atualmente estima-se 700 prisioneiros políticos': o Reel 02 usou 1.360 (Prisoners Defenders). Qual fonte? O número não foi para a tela.",
   "tipo": "Dúvida",
   "autor": "Isa",
@@ -261,7 +261,7 @@
  },
  {
   "id": "isa-23",
-  "t": 389.91,
+  "t": 469.03,
   "texto": "Vídeo: '359 manifestantes de 2021 com penas de até 22 anos': sem fonte no material (o Reel 03 usou 'mais de mil presos', Cubalex, e '227 respondem por sedição', Prisoners Defenders). Só a data dos protestos está na tela.",
   "tipo": "Dúvida",
   "autor": "Isa",
@@ -272,7 +272,7 @@
  },
  {
   "id": "isa-24",
-  "t": 459.91,
+  "t": 539.03,
   "texto": "Vídeo: Grafia: Abel Sierra Madero (ele fala 'Madeiro'); escrevi Madero na tela. O título da publicação ('A Academia para Produzir Machos em Cuba') não conferi e não pus na tela. A frase de Héctor Santiago ('Volviéndonos a la fuerza heterosexuales') está num cartão como ele leu: conferir no original.",
   "tipo": "Dúvida",
   "autor": "Isa",
@@ -280,11 +280,11 @@
   "thread": [],
   "criadoEm": 0,
   "updatedAt": 0,
-  "tFim": 514.91
+  "tFim": 594.03
  },
  {
   "id": "isa-25",
-  "t": 532.91,
+  "t": 612.03,
   "texto": "Vídeo: '850 homossexuais', segundo Felipe Guerra Matos 'em entrevista em 2015': conferir a fonte (está na tela com 'segundo Felipe Guerra Matos').",
   "tipo": "Dúvida",
   "autor": "Isa",
@@ -295,7 +295,7 @@
  },
  {
   "id": "isa-26",
-  "t": 551.91,
+  "t": 631.03,
   "texto": "Vídeo: 'Em 2026, o historiador Júlio César Pagés' (provavelmente Julio César González Pagés; o ano parece errado) e 'dos 180 suicídios, cerca de 90 foram de homossexuais', enquanto antes ele disse 192 suicídios. Nenhum desses números foi para a tela.",
   "tipo": "Dúvida",
   "autor": "Isa",
@@ -306,7 +306,7 @@
  },
  {
   "id": "isa-27",
-  "t": 589.91,
+  "t": 669.03,
   "texto": "Vídeo: 'A psicóloga Maria Helena Solé' (grafia?), '1966' e 'publicada em 2026 pela revista Cuban Studies': conferir. Na tela só 'o relato de uma psicóloga, 1966' e 'Cuban Studies'.",
   "tipo": "Dúvida",
   "autor": "Isa",
@@ -314,11 +314,11 @@
   "thread": [],
   "criadoEm": 0,
   "updatedAt": 0,
-  "tFim": 616.91
+  "tFim": 696.03
  },
  {
   "id": "isa-28",
-  "t": 637.91,
+  "t": 717.03,
   "texto": "Vídeo: 'Ele próprio assumiu a responsabilidade por esses choques elétricos': na entrevista ao La Jornada (2010) Fidel assume a responsabilidade pela perseguição aos homossexuais, e a frase não fala de choques. A leitura do Rodrigo vai além do que Fidel disse. Manter?",
   "tipo": "Dúvida",
   "autor": "Isa",
@@ -329,7 +329,7 @@
  },
  {
   "id": "isa-29",
-  "t": 731.91,
+  "t": 811.03,
   "texto": "Vídeo: 'Foram 1 milhão e 400 milhões cubanos': erro de fala (é 1,4 milhão, como no card dele, que está na tela). Regravar a frase ou deixar o card corrigindo? Mais adiante ele diz 'imigrantes' (são emigrantes).",
   "tipo": "Dúvida",
   "autor": "Isa",
@@ -340,7 +340,7 @@
  },
  {
   "id": "isa-30",
-  "t": 904.91,
+  "t": 984.03,
   "texto": "Vídeo: 'Em 1965... o Birô Político nenhum, o Secretariado nenhum': no card do Rodrigo o traço quer dizer 'dados não confirmados', não 'nenhum'. E 'só tiveram negros a partir de 2014' é o primeiro ano com dado no card, não necessariamente o primeiro com negros. Regravar ou cortar o 'nenhum'?",
   "tipo": "Dúvida",
   "autor": "Isa",
@@ -348,11 +348,11 @@
   "thread": [],
   "criadoEm": 0,
   "updatedAt": 0,
-  "tFim": 915.91
+  "tFim": 995.03
  },
  {
   "id": "isa-31",
-  "t": 978.91,
+  "t": 1058.03,
   "texto": "Vídeo: 'Mais negros influentes politicamente na corte de Dom Pedro II do que na história do PCC': comparação sem fonte. Manter?",
   "tipo": "Dúvida",
   "autor": "Isa",
@@ -363,7 +363,7 @@
  },
  {
   "id": "isa-32",
-  "t": 401.91,
+  "t": 481.03,
   "texto": "Vídeo: 'Unidades Militares de Ajuda à Produção Agrícola': o nome oficial não tem 'Agrícola' (na tela: Unidades Militares de Ayuda a la Producción). E 'a sua maioria eram cristãos, dissidentes políticos e homossexuais': o 'maioria' não tem fonte conferida.",
   "tipo": "Dúvida",
   "autor": "Isa",
@@ -371,11 +371,11 @@
   "thread": [],
   "criadoEm": 0,
   "updatedAt": 0,
-  "tFim": 431.91
+  "tFim": 511.03
  },
  {
   "id": "isa-33",
-  "t": 693.91,
+  "t": 773.03,
   "texto": "Vídeo: 'Por conta da política de fechar escolas particulares e religiosas à força': a nacionalização do ensino é de 1961, e a causa mais citada da Operação Pedro Pan é o medo de os pais perderem o pátrio poder. Leve, mas vale conferir.",
   "tipo": "Dúvida",
   "autor": "Isa",
@@ -386,7 +386,7 @@
  },
  {
   "id": "isa-34",
-  "t": 0,
+  "t": 79.12,
   "semTempo": true,
   "texto": "Vídeo: Cortado por ser possível piada partidária: 'Vai ficar irônico' e 'Eles gostam desse número, é impressionante' (sobre o 22, número de partido). Cortei pela regra do canal (nada partidário). Volta?",
   "tipo": "Dúvida",
@@ -398,7 +398,7 @@
  },
  {
   "id": "isa-35",
-  "t": 292.91,
+  "t": 372.03,
   "texto": "Vídeo: Humor mantido: 'na hora de botar a ferradura / trazer feno pro seu almoço' e 'A medicina em Cuba funciona... Hugo Chávez foi pra lá e morreu' (o Chávez se tratou em Cuba e morreu em Caracas, em 2013; a piada pode ser lida como fato). Ficam?",
   "tipo": "Dúvida",
   "autor": "Isa",
@@ -409,7 +409,7 @@
  },
  {
   "id": "isa-36",
-  "t": 0,
+  "t": 79.12,
   "semTempo": true,
   "texto": "Vídeo: Abertura longa: antes de 'Eu sou Rodrigo' havia 2:51 de dados em cadeira virada. Para a retenção, uma opção era subir a apresentação para logo depois do bloco 1958 x hoje e deixar o embargo depois. Mantive a ordem do Rodrigo. Agora a abertura em colagem substitui esse trecho.",
   "tipo": "Dúvida",
@@ -421,7 +421,7 @@
  },
  {
   "id": "isa-37",
-  "t": 0,
+  "t": 79.12,
   "semTempo": true,
   "texto": "Vídeo: Também fora: 'Artigo 56.' e 'Artigo 220...' (falsas partidas: ele só lê os arts. 4, 5, 55 e 229), 'Corta só aí' e o take repetido 'E quanto à repressão?'.",
   "tipo": "Dúvida",
@@ -433,7 +433,7 @@
  },
  {
   "id": "isa-38",
-  "t": 0,
+  "t": 79.12,
   "semTempo": true,
   "texto": "Vídeo: Fora da v1: a foto do Che com charuto (René Burri/Magnum, 1963): o Commons marca domínio público, mas é de agência com direitos ativos.",
   "tipo": "Dúvida",
@@ -445,7 +445,7 @@
  },
  {
   "id": "isa-39",
-  "t": 0,
+  "t": 79.12,
   "semTempo": true,
   "texto": "Vídeo: Na v1, mas sem licença conferida (rascunho interno, não pode ir ao ar assim): as 2 fotos da UMAP (a do canavial com torre tem cara de cena de filme ou imagem gerada: o Rodrigo sabe a origem?), Che/Raúl/Vilma 1964 (Ullstein Bild), as 3 'Cuba hoje' e 12 das 'Cuba anos 50' sem origem achada. Se o Rodrigo não souber, troco pelas do Commons antes da versão final.",
   "tipo": "Dúvida",
@@ -457,7 +457,7 @@
  },
  {
   "id": "isa-40",
-  "t": 0,
+  "t": 79.12,
   "semTempo": true,
   "texto": "Vídeo: 'Conducta Impropia': nenhuma cena do documentário entra, só a ficha do Rodrigo. A ficha recria o cartaz do filme com IA, e o cartaz original tem direitos. Confirmar se o Rodrigo quer arriscar (uso de citação ou crítica costuma ser aceito, mas não é garantido).",
   "tipo": "Dúvida",
@@ -469,7 +469,7 @@
  },
  {
   "id": "isa-41",
-  "t": 0,
+  "t": 79.12,
   "semTempo": true,
   "texto": "Vídeo: Cards do Rodrigo: o de líderes diz Raúl 'chefe do regime (2008-2018)' (ele foi primeiro-secretário do partido até 2021) e o de composição racial usa travessão no título. Não mexi (fichas do Rodrigo nunca são refeitas). Ele quer corrigir?",
   "tipo": "Dúvida",
