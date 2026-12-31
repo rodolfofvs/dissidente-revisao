@@ -216,7 +216,7 @@
  },
  {
   "id": "isa-19",
-  "t": 221.03,
+  "t": 220.33,
   "texto": "Vídeo: 'Porque por mal prevalecer, basta que os bons não façam nada': tropeço na frase. Costuma ser atribuída a Edmund Burke, mas a atribuição é duvidosa. Não pus autor na tela.",
   "tipo": "Dúvida",
   "autor": "Isa",
@@ -227,7 +227,7 @@
  },
  {
   "id": "isa-20",
-  "t": 394.03,
+  "t": 399.31,
   "texto": "Vídeo: Números da repressão (3.069 execuções por fuzilamento, Hugh Thomas, 1.273 mortes políticas suspeitas, 1.183 desaparecimentos, 279 mortes em fuga, 192 suicídios, 506 mortes por falta de atendimento médico): não veio card de fonte. Na v1 está 'FALTA O RODRIGO INDICAR'. O Reel 04 usou 3.084 fuzilamentos (Cuba Archive). Qual é a fonte e a data?",
   "tipo": "Dúvida",
   "autor": "Isa",
@@ -235,11 +235,11 @@
   "thread": [],
   "criadoEm": 0,
   "updatedAt": 0,
-  "tFim": 434.03
+  "tFim": 437.28
  },
  {
   "id": "isa-21",
-  "t": 446.03,
+  "t": 448.43,
   "texto": "Vídeo: 'Em discurso, em 1965, Fidel admitiu 20 mil presos políticos': pelo que conheço foi em entrevista ao jornalista Lee Lockwood (1965), não em discurso. Conferir antes de publicar.",
   "tipo": "Dúvida",
   "autor": "Isa",
@@ -250,7 +250,7 @@
  },
  {
   "id": "isa-22",
-  "t": 464.03,
+  "t": 466.15,
   "texto": "Vídeo: 'Atualmente estima-se 700 prisioneiros políticos': o Reel 02 usou 1.360 (Prisoners Defenders). Qual fonte? O número não foi para a tela.",
   "tipo": "Dúvida",
   "autor": "Isa",
@@ -261,7 +261,7 @@
  },
  {
   "id": "isa-23",
-  "t": 469.03,
+  "t": 471.77,
   "texto": "Vídeo: '359 manifestantes de 2021 com penas de até 22 anos': sem fonte no material (o Reel 03 usou 'mais de mil presos', Cubalex, e '227 respondem por sedição', Prisoners Defenders). Só a data dos protestos está na tela.",
   "tipo": "Dúvida",
   "autor": "Isa",
@@ -272,7 +272,7 @@
  },
  {
   "id": "isa-24",
-  "t": 539.03,
+  "t": 539.38,
   "texto": "Vídeo: Grafia: Abel Sierra Madero (ele fala 'Madeiro'); escrevi Madero na tela. O título da publicação ('A Academia para Produzir Machos em Cuba') não conferi e não pus na tela. A frase de Héctor Santiago ('Volviéndonos a la fuerza heterosexuales') está num cartão como ele leu: conferir no original.",
   "tipo": "Dúvida",
   "autor": "Isa",
@@ -280,11 +280,11 @@
   "thread": [],
   "criadoEm": 0,
   "updatedAt": 0,
-  "tFim": 594.03
+  "tFim": 590.45
  },
  {
   "id": "isa-25",
-  "t": 612.03,
+  "t": 607.35,
   "texto": "Vídeo: '850 homossexuais', segundo Felipe Guerra Matos 'em entrevista em 2015': conferir a fonte (está na tela com 'segundo Felipe Guerra Matos').",
   "tipo": "Dúvida",
   "autor": "Isa",
@@ -295,7 +295,7 @@
  },
  {
   "id": "isa-26",
-  "t": 631.03,
+  "t": 624.71,
   "texto": "Vídeo: 'Em 2026, o historiador Júlio César Pagés' (provavelmente Julio César González Pagés; o ano parece errado) e 'dos 180 suicídios, cerca de 90 foram de homossexuais', enquanto antes ele disse 192 suicídios. Nenhum desses números foi para a tela.",
   "tipo": "Dúvida",
   "autor": "Isa",
@@ -306,7 +306,7 @@
  },
  {
   "id": "isa-27",
-  "t": 669.03,
+  "t": 661.73,
   "texto": "Vídeo: 'A psicóloga Maria Helena Solé' (grafia?), '1966' e 'publicada em 2026 pela revista Cuban Studies': conferir. Na tela só 'o relato de uma psicóloga, 1966' e 'Cuban Studies'.",
   "tipo": "Dúvida",
   "autor": "Isa",
@@ -314,11 +314,11 @@
   "thread": [],
   "criadoEm": 0,
   "updatedAt": 0,
-  "tFim": 696.03
+  "tFim": 688.71
  },
  {
   "id": "isa-28",
-  "t": 717.03,
+  "t": 708.93,
   "texto": "Vídeo: 'Ele próprio assumiu a responsabilidade por esses choques elétricos': na entrevista ao La Jornada (2010) Fidel assume a responsabilidade pela perseguição aos homossexuais, e a frase não fala de choques. A leitura do Rodrigo vai além do que Fidel disse. Manter?",
   "tipo": "Dúvida",
   "autor": "Isa",
@@ -329,7 +329,7 @@
  },
  {
   "id": "isa-29",
-  "t": 811.03,
+  "t": 800.79,
   "texto": "Vídeo: 'Foram 1 milhão e 400 milhões cubanos': erro de fala (é 1,4 milhão, como no card dele, que está na tela). Regravar a frase ou deixar o card corrigindo? Mais adiante ele diz 'imigrantes' (são emigrantes).",
   "tipo": "Dúvida",
   "autor": "Isa",
@@ -340,7 +340,7 @@
  },
  {
   "id": "isa-30",
-  "t": 984.03,
+  "t": 965.45,
   "texto": "Vídeo: 'Em 1965... o Birô Político nenhum, o Secretariado nenhum': no card do Rodrigo o traço quer dizer 'dados não confirmados', não 'nenhum'. E 'só tiveram negros a partir de 2014' é o primeiro ano com dado no card, não necessariamente o primeiro com negros. Regravar ou cortar o 'nenhum'?",
   "tipo": "Dúvida",
   "autor": "Isa",
@@ -348,11 +348,11 @@
   "thread": [],
   "criadoEm": 0,
   "updatedAt": 0,
-  "tFim": 995.03
+  "tFim": 976.48
  },
  {
   "id": "isa-31",
-  "t": 1058.03,
+  "t": 1037.09,
   "texto": "Vídeo: 'Mais negros influentes politicamente na corte de Dom Pedro II do que na história do PCC': comparação sem fonte. Manter?",
   "tipo": "Dúvida",
   "autor": "Isa",
@@ -363,7 +363,7 @@
  },
  {
   "id": "isa-32",
-  "t": 481.03,
+  "t": 482.96,
   "texto": "Vídeo: 'Unidades Militares de Ajuda à Produção Agrícola': o nome oficial não tem 'Agrícola' (na tela: Unidades Militares de Ayuda a la Producción). E 'a sua maioria eram cristãos, dissidentes políticos e homossexuais': o 'maioria' não tem fonte conferida.",
   "tipo": "Dúvida",
   "autor": "Isa",
@@ -371,11 +371,11 @@
   "thread": [],
   "criadoEm": 0,
   "updatedAt": 0,
-  "tFim": 511.03
+  "tFim": 513.44
  },
  {
   "id": "isa-33",
-  "t": 773.03,
+  "t": 763.19,
   "texto": "Vídeo: 'Por conta da política de fechar escolas particulares e religiosas à força': a nacionalização do ensino é de 1961, e a causa mais citada da Operação Pedro Pan é o medo de os pais perderem o pátrio poder. Leve, mas vale conferir.",
   "tipo": "Dúvida",
   "autor": "Isa",
@@ -398,7 +398,7 @@
  },
  {
   "id": "isa-35",
-  "t": 372.03,
+  "t": 377.65,
   "texto": "Vídeo: Humor mantido: 'na hora de botar a ferradura / trazer feno pro seu almoço' e 'A medicina em Cuba funciona... Hugo Chávez foi pra lá e morreu' (o Chávez se tratou em Cuba e morreu em Caracas, em 2013; a piada pode ser lida como fato). Ficam?",
   "tipo": "Dúvida",
   "autor": "Isa",
